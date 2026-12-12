@@ -147,18 +147,19 @@ public static class ArchiveActions
         var sdkPackagePath =
             $"{workingDirectory.FullName}/{sdkPackageFileUrl.Segments.Last()}";
 
-        // Sometimes the extract operation fails with FileNotFoundException, so we retry 3 times.
+        // Downloads can fail transiently (IOException) and the extract operation sometimes fails with
+        // FileNotFoundException, so we retry 3 times with a growing delay.
         var trial = 1;
         while (true)
         {
-            await FileDownloader.DownloadFileAsync(
-                workingDirectory.FullName,
-                overwrite: true,
-                cancellationToken: CancellationToken.None,
-                runtimePackageFileUrl, aspnetCoreRuntimePackageFileUrl, sdkPackageFileUrl);
-
             try
             {
+                await FileDownloader.DownloadFileAsync(
+                    workingDirectory.FullName,
+                    overwrite: true,
+                    cancellationToken: CancellationToken.None,
+                    runtimePackageFileUrl, aspnetCoreRuntimePackageFileUrl, sdkPackageFileUrl);
+
                 return ReadVersionsFromDotVersionFiles(
                     runtimePackagePath,
                     aspNetCoreRuntimePackagePath,
@@ -166,7 +167,7 @@ public static class ArchiveActions
                     workingDirectory,
                     shouldDeleteFiles);
             }
-            catch (FileNotFoundException e)
+            catch (IOException e)
             {
                 if (trial++ >= 3)
                 {
@@ -176,6 +177,8 @@ public static class ArchiveActions
                 Logger.LogWarning(
                     "Attempt {Trial} to read .NET versions failed with error: {EMessage}. Retrying...",
                     trial - 1, e.Message);
+
+                await Task.Delay(TimeSpan.FromSeconds(5 * (trial - 1)));
             }
         }
     }
