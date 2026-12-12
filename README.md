@@ -23,10 +23,10 @@ A tool to generate release metadata files (`release.json`) for .NET packages acr
 ## Usage
 
 ### Prerequisites
-- .NET 8 SDK
+- .NET 10 SDK
 
 ```bash
-sudo apt install dotnet8
+sudo apt install dotnet10
 ```
 
 ### Build
