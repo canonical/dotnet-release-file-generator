@@ -2,9 +2,9 @@
   {
     "channel-version": "11.0",
     "product": ".NET",
-    "support-phase": "preview",
+    "support-phase": "active",
     "release-type": "sts",
-    "eol-date": null,
+    "eol-date": "2028-11-14",
     "source-package-name": "dotnet11",
     "runtime-binary-package-name": "dotnet-runtime-11.0",
     "aspnetcore-runtime-binary-package-name": "aspnetcore-runtime-11.0",
@@ -26,7 +26,7 @@
   {
     "channel-version": "9.0",
     "product": ".NET",
-    "support-phase": "active",
+    "support-phase": "eol",
     "release-type": "sts",
     "eol-date": "2026-11-10",
     "source-package-name": "dotnet9",
@@ -38,7 +38,7 @@
   {
     "channel-version": "8.0",
     "product": ".NET",
-    "support-phase": "active",
+    "support-phase": "eol",
     "release-type": "lts",
     "eol-date": "2026-11-10",
     "source-package-name": "dotnet8",
