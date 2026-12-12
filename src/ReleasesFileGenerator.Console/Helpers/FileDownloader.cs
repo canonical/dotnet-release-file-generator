@@ -1,3 +1,4 @@
+using System.Collections.Concurrent;
 using Downloader;
 using Spectre.Console;
 
@@ -24,6 +25,7 @@ public static class FileDownloader
             .StartAsync(async ctx =>
             {
                 var tasks = new List<Task>();
+                var errors = new ConcurrentQueue<(Uri, Exception)>();
 
                 foreach (var fileUrl in fileUrls)
                 {
@@ -60,6 +62,11 @@ public static class FileDownloader
 
                     download.DownloadStarted += (s, e) => progressTask.MaxValue(e.TotalBytesToReceive);
 
+                    download.DownloadFileCompleted += (_, e) =>
+                    {
+                        if (e.Error is not null) errors.Enqueue((fileUrl, e.Error));
+                    };
+
                     tasks.Add(download.StartAsync(cancellationToken));
 
                     progressTask.StartTask();
@@ -67,9 +74,10 @@ public static class FileDownloader
 
                 await Task.WhenAll(tasks);
 
-                if (tasks.Any(t => t.IsFaulted))
+                // Downloader does not fault the task on failure; the error is only reported via the event.
+                if (errors.TryPeek(out var first))
                 {
-                    throw new ApplicationException("One or more downloads failed.");
+                    throw new IOException($"Download failed for {first.Item1}: {first.Item2.Message}", first.Item2);
                 }
             });
     }
