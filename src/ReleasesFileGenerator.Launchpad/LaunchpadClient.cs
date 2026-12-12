@@ -12,7 +12,7 @@ internal static class LaunchpadClient
 
     static LaunchpadClient()
     {
-        HttpClient = new HttpClient();
+        HttpClient = new HttpClient(new RetryHandler()) { Timeout = TimeSpan.FromMinutes(5) };
         HttpClient.DefaultRequestHeaders.UserAgent.ParseAdd(UserAgent);
     }
 

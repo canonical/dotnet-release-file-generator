@@ -20,6 +20,7 @@
 
     <ItemGroup>
       <ProjectReference Include="..\..\src\ReleasesFileGenerator.Types\ReleasesFileGenerator.Types.csproj" />
+      <ProjectReference Include="..\..\src\ReleasesFileGenerator.Launchpad\ReleasesFileGenerator.Launchpad.csproj" />
     </ItemGroup>
 
 </Project>
