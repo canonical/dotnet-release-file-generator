@@ -4,6 +4,7 @@ using Flamenco.Packaging.Dpkg;
 using Microsoft.Extensions.Logging;
 using ReleasesFileGenerator.Console.Helpers;
 using ReleasesFileGenerator.Console.Models;
+using ReleasesFileGenerator.Launchpad;
 using ReleasesFileGenerator.Launchpad.Types;
 using ReleasesFileGenerator.Launchpad.Types.Enums;
 using ReleasesFileGenerator.Types;
@@ -14,7 +15,7 @@ namespace ReleasesFileGenerator.Console;
 
 public static class ReleaseHistoryGenerator
 {
-    private static readonly HttpClient HttpClient = new();
+    private static readonly HttpClient HttpClient = new(new RetryHandler()) { Timeout = TimeSpan.FromMinutes(5) };
 
     public static async Task<ChannelDetails> Generate(
         DirectoryInfo workingDirectory,
