@@ -1,0 +1,195 @@
+{
+  "channel-version": "10.0",
+  "latest-release": "10.0.16",
+  "latest-release-date": "2026-12-16",
+  "latest-runtime": "10.0.16",
+  "latest-sdk": "10.0.116",
+  "support-phase": "active",
+  "release-type": "lts",
+  "eol-date": "2028-11-14",
+  "lifecycle-policy": null,
+  "releases": [
+    {
+      "release-date": "2026-12-16",
+      "release-version": "10.0.16",
+      "security": true,
+      "cve-list": [
+        {
+          "cve-id": "CVE-2026-128145",
+          "cve-url": "https://ubuntu.com/security/CVE-2026-128145"
+        },
+        {
+          "cve-id": "CVE-2026-133284",
+          "cve-url": "https://ubuntu.com/security/CVE-2026-133284"
+        },
+        {
+          "cve-id": "CVE-2026-133285",
+          "cve-url": "https://ubuntu.com/security/CVE-2026-133285"
+        },
+        {
+          "cve-id": "CVE-2026-133286",
+          "cve-url": "https://ubuntu.com/security/CVE-2026-133286"
+        },
+        {
+          "cve-id": "CVE-2026-133289",
+          "cve-url": "https://ubuntu.com/security/CVE-2026-133289"
+        },
+        {
+          "cve-id": "CVE-2026-133290",
+          "cve-url": "https://ubuntu.com/security/CVE-2026-133290"
+        },
+        {
+          "cve-id": "CVE-2026-133291",
+          "cve-url": "https://ubuntu.com/security/CVE-2026-133291"
+        },
+        {
+          "cve-id": "CVE-2026-133292",
+          "cve-url": "https://ubuntu.com/security/CVE-2026-133292"
+        },
+        {
+          "cve-id": "CVE-2026-133295",
+          "cve-url": "https://ubuntu.com/security/CVE-2026-133295"
+        },
+        {
+          "cve-id": "CVE-2026-133296",
+          "cve-url": "https://ubuntu.com/security/CVE-2026-133296"
+        },
+        {
+          "cve-id": "CVE-2026-133297",
+          "cve-url": "https://ubuntu.com/security/CVE-2026-133297"
+        },
+        {
+          "cve-id": "CVE-2026-133298",
+          "cve-url": "https://ubuntu.com/security/CVE-2026-133298"
+        },
+        {
+          "cve-id": "CVE-2026-133299",
+          "cve-url": "https://ubuntu.com/security/CVE-2026-133299"
+        },
+        {
+          "cve-id": "CVE-2026-133301",
+          "cve-url": "https://ubuntu.com/security/CVE-2026-133301"
+        },
+        {
+          "cve-id": "CVE-2026-136567",
+          "cve-url": "https://ubuntu.com/security/CVE-2026-136567"
+        },
+        {
+          "cve-id": "CVE-2026-136568",
+          "cve-url": "https://ubuntu.com/security/CVE-2026-136568"
+        },
+        {
+          "cve-id": "CVE-2026-136570",
+          "cve-url": "https://ubuntu.com/security/CVE-2026-136570"
+        },
+        {
+          "cve-id": "CVE-2026-136581",
+          "cve-url": "https://ubuntu.com/security/CVE-2026-136581"
+        }
+      ],
+      "release-notes": null,
+      "runtime": {
+        "version": "10.0.16",
+        "version-display": "10.0.16"
+      },
+      "sdk": {
+        "version": "10.0.116",
+        "version-display": "10.0.116",
+        "runtime-version": "10.0.16"
+      },
+      "sdks": [
+        {
+          "version": "10.0.116",
+          "version-display": "10.0.116",
+          "runtime-version": "10.0.16"
+        }
+      ],
+      "aspnetcore-runtime": {
+        "version": "10.0.16",
+        "version-display": "10.0.16"
+      }
+    },
+    {
+      "release-date": "2026-12-02",
+      "release-version": "10.0.15",
+      "security": true,
+      "cve-list": [
+        {
+          "cve-id": "CVE-2026-105544",
+          "cve-url": "https://ubuntu.com/security/CVE-2026-105544"
+        },
+        {
+          "cve-id": "CVE-2026-109475",
+          "cve-url": "https://ubuntu.com/security/CVE-2026-109475"
+        },
+        {
+          "cve-id": "CVE-2026-109476",
+          "cve-url": "https://ubuntu.com/security/CVE-2026-109476"
+        },
+        {
+          "cve-id": "CVE-2026-114146",
+          "cve-url": "https://ubuntu.com/security/CVE-2026-114146"
+        },
+        {
+          "cve-id": "CVE-2026-114147",
+          "cve-url": "https://ubuntu.com/security/CVE-2026-114147"
+        },
+        {
+          "cve-id": "CVE-2026-114149",
+          "cve-url": "https://ubuntu.com/security/CVE-2026-114149"
+        },
+        {
+          "cve-id": "CVE-2026-114155",
+          "cve-url": "https://ubuntu.com/security/CVE-2026-114155"
+        }
+      ],
+      "release-notes": null,
+      "runtime": {
+        "version": "10.0.15",
+        "version-display": "10.0.15"
+      },
+      "sdk": {
+        "version": "10.0.115",
+        "version-display": "10.0.115",
+        "runtime-version": "10.0.15"
+      },
+      "sdks": [
+        {
+          "version": "10.0.115",
+          "version-display": "10.0.115",
+          "runtime-version": "10.0.15"
+        }
+      ],
+      "aspnetcore-runtime": {
+        "version": "10.0.15",
+        "version-display": "10.0.15"
+      }
+    },
+    {
+      "release-date": "2026-10-15",
+      "release-version": "10.0.12",
+      "security": false,
+      "release-notes": null,
+      "runtime": {
+        "version": "10.0.12",
+        "version-display": "10.0.12"
+      },
+      "sdk": {
+        "version": "10.0.112",
+        "version-display": "10.0.112",
+        "runtime-version": "10.0.12"
+      },
+      "sdks": [
+        {
+          "version": "10.0.112",
+          "version-display": "10.0.112",
+          "runtime-version": "10.0.12"
+        }
+      ],
+      "aspnetcore-runtime": {
+        "version": "10.0.12",
+        "version-display": "10.0.12"
+      }
+    }
+  ]
+}
